@@ -21,15 +21,19 @@ it's very simple to solve
 
 ## Rietveld Refinement Steps
 
-1. Step 1 - Convert experimental data into .dat file
+1. **Step 1** - Convert experimental data into .dat file
    1. Only single row with step size
 
 ![alt text](image-75.png)
 
 ![alt text](image-76.png)
 
-2. Step 2 - Obtain the best available reference file. we have already provided you.
-3. Step 3 - Convert .cif file into pcr file  where fullprof will store all the required information and result corresponding to the refinment.
+> In below graph we don't have any background as it touches baseline absolute zero. So we don't have any finite background  
+
+![alt text](image-88.png)
+
+2. **Step 2** - Obtain the best available reference file from the literature. we have already provided you. Later we will have detailed discussion
+3. **Step 3** - Convert .cif file into pcr file  where fullprof will store all the required parameter information and result corresponding to the refinment.
 
 ![alt text](image-1.png)
 
@@ -45,7 +49,7 @@ Click on "Save" icon and .pcr file will be generated
 
 ![alt text](image-86.png)
 
-> This is the utmost important file because all the calculation steps, parameter results will be store in this PCR file itself  
+> This is the utmost important file **because all the calculation steps, parameter results will be store in this PCR file itself** 
 
 * click on Patterns option and and below will open and click on data file peak shape.
 
@@ -79,11 +83,16 @@ Click on Run FullProf Program and you will get graph like this
 
 ![alt text](image-9.png)
 
-* Red - Black to get the blue
-* Our objective should be that Blue line should be straight line after refinement
+* Do **Black - red** to get the blue
+  * So if red supercedes black you get positive
+  * if black supercedes red you get negative component
+  * > Blue is the residual plot
 
+![alt text](image-89.png)
 
-* Example
+* Hence **Our objective should be that Blue line should be straight line after refinement**
+
+* Example - 
 
 ![alt text](image-77.png)
 
