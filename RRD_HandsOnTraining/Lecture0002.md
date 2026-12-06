@@ -64,8 +64,12 @@ The blue line will have some humps and dumps even on the complete fitting part
 
 ![alt text](image-19.png)
 
+
+![alt text](image-91.png)
+
 > Typical XRD pattern consists of both sharp peaks at lower 2theta and broad peaks at a higher 2theta  
-> So therefor I cannot purely use the Gaussian function and the Larentzian function till the time I sees either all sharp peaks or all broad peaks.  
+> So therefore I cannot purely use the Gaussian function and the Larentzian function till the time I sees either all sharp peaks or all broad peaks.  
+
 > So If I get a mix of both, I am going to use another mathematical function which is called as a pseudo voight function  
 
 ## Pseudo-Voight function
@@ -103,7 +107,7 @@ Select v and deselct u, run FullProf Program
 
 ![alt text](image-26.png)
 
-> And that is why you ended up with the overfitting residual function 49.8 which is far lower than the theoritical limit  
+> **And that is why you ended up with the overfitting residual function 49.8 which is far lower than the theoritical limit**
 
 > you will get more files after refinement - .out, .prf, .sum, .fst
 
