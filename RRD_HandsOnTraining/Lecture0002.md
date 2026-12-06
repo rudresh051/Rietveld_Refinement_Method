@@ -8,7 +8,7 @@
 > There is a mismatch between peak width
 > Peak width is more in data as compared to calculated one
 
-* Whenever you require the tuning of Theta values, you need to do the tuning of a,b,c parameter
+* **Whenever you require the tuning of Theta values, you need to do the tuning of a,b,c parameter**
 * So whenever the calculated 2theta does not overlap with the experimental one, you are supposed to carry out the a,b,c tuning
 * So in above , the 2theta has perfect overlap
 * Width is not overlap, intensity is not overlap - I am not concerned about it at this stage.

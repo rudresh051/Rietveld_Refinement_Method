@@ -92,6 +92,9 @@ Click on Run FullProf Program and you will get graph like this
 
 * Hence **Our objective should be that Blue line should be straight line after refinement**
 
+
+![alt text](image-90.png)
+
 * Example - 
 
 ![alt text](image-77.png)
