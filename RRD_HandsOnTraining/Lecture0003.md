@@ -2,7 +2,7 @@
 
 ![alt text](image-33.png)
 
-> As 2theta increases, FWHM value increase. i.e. Peaks become broad
+> **As 2theta increases, FWHM value increase. i.e. Peaks become broad**
 
 ![alt text](image-34.png)
 
