@@ -125,10 +125,33 @@ you will get 2 more file
 
 ![alt text](image-30.png)
 
+## What to add in the Manuscript
+
+Click on below icon
+![alt text](image-92.png)
+
+![alt text](image-93.png)
+
+![alt text](image-94.png)
+
+let it be default file
+
+![alt text](image-95.png)
+
+then choose the PICS file
+
+![alt text](image-96.png)
+
 Open the graph using WinPlot
 
 ![alt text](image-32.png)
 
+
+Now save the data as XYY or multicolumns. Choose XYY. both are same
+
+![alt text](image-97.png)
+
+![alt text](image-98.png)
 
 * Import the xyy file in Origin
 
