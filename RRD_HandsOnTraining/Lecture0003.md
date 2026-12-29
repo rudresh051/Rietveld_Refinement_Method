@@ -1,8 +1,15 @@
 # Analysis of LiF
 
+* Open `.hkl` file
+
 ![alt text](image-33.png)
 
+**Question** - Typically the peaks become broader or sharper as you go from lower 2theta to higher 2theta  
+It generally becomes broad  
+
 > **As 2theta increases, FWHM value increase. i.e. Peaks become broad**
+
+* Open `.out` file
 
 ![alt text](image-34.png)
 
